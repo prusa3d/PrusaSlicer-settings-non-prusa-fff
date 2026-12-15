@@ -1,4 +1,5 @@
 min_slic3r_version = 2.8.0-alpha0
+2.0.6 Added NOVTAU PLA, PETG, ASA and TPU filaments.
 2.0.5 Lowered FilAr PLA Mate bed temperature to 50 C.
 2.0.4 Added templates for FilAr PLA, PLA Mate and PETG filaments.
 2.0.3 Updated 3D-Fuel filament templates.
